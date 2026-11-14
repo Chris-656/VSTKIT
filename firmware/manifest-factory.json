@@ -1,13 +1,13 @@
 {
   "name": "VST-KIT",
-  "version": "vstkit_50_3.2.7",
+  "version": "vstkit_50_3.2.8",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "hw50/vstkit_50_3.2.7_full.bin",
+          "path": "hw50/vstkit_50_3.2.8_full.bin",
           "offset": 0
         }
       ]
