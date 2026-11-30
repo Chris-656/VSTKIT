@@ -1,0 +1,16 @@
+{
+  "name": "VST-KIT",
+  "version": "vstkit_60_3.2.10",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "vstkit_60_3.2.10_full.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

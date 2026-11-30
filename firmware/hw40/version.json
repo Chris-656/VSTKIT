@@ -1,8 +1,8 @@
 {
-  "version": "vstkit_40_3.2.9",
+  "version": "vstkit_40_3.2.10",
   "hw": 40,
-  "sw": "3.2.9",
-  "full": "vstkit_40_3.2.9_full.bin",
-  "update": "vstkit_40_3.2.9_update.bin",
-  "built": "2026-11-27T10:12:53+01:00"
+  "sw": "3.2.10",
+  "full": "vstkit_40_3.2.10_full.bin",
+  "update": "vstkit_40_3.2.10_update.bin",
+  "built": "2026-11-30T10:28:53+01:00"
 }
