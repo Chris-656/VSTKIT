@@ -1,14 +1,18 @@
 {
   "name": "VST-KIT",
-  "version": "vstkit_60_3.3.0",
+  "version": "vstkit_60_4.0.0",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "vstkit_60_3.3.0_update.bin",
+          "path": "vstkit_60_4.0.0_update.bin",
           "offset": 57344
+        },
+        {
+          "path": "vstkit_60_4.0.0_partitions.bin",
+          "offset": 32768
         }
       ]
     }
