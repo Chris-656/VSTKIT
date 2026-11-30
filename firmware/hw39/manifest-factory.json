@@ -1,13 +1,13 @@
 {
   "name": "VST-KIT",
-  "version": "vstkit_39_4.0.0",
+  "version": "vstkit_39_4.0.1",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "vstkit_39_4.0.0_full.bin",
+          "path": "vstkit_39_4.0.1_full.bin",
           "offset": 0
         }
       ]
